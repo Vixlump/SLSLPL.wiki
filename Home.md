@@ -1,3 +1,4 @@
-Welcome to the SLSLPL wiki!
+**Welcome to the //+ wiki!**
 
-I will be adding things here as slslpl gets developed
+**I will be adding things here as //+ gets developed.**
+
