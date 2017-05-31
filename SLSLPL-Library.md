@@ -13,7 +13,7 @@
 **1.**
 1. `out_line`
 2. `out_input`
-3. `out_math
+3. `out_math`
 4. `out_mathadd`
 5. `out_mathsub`
 6. `out_mathdiv`
@@ -27,7 +27,7 @@
 
 
 **3.**
-1. `math_input
+1. `math_input`
 2. `math_add`
 3. `math_sub`
 4. `math_div`
