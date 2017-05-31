@@ -37,8 +37,8 @@
 
 
 **4.**
-1. `xlib_run
-2. `xlib_ret
+1. `xlib_run`
+2. `xlib_ret`
 3. `.`
 
 
