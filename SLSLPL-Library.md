@@ -77,3 +77,4 @@
 2. `log_time`
 3. `log_date`
 4. `log_line` Actions: type the log message on the first action line.
+5. `log_input`
