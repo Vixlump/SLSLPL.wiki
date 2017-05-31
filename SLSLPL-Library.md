@@ -11,69 +11,69 @@
 
 
 **1.**
-`out_line`
-`out_input`
-`out_math
-`out_mathadd`
-`out_mathsub`
-`out_mathdiv`
-`out_mathmul`
-`out_file`
+1. `out_line`
+2. `out_input`
+3. `out_math
+4. `out_mathadd`
+5. `out_mathsub`
+6. `out_mathdiv`
+7. `out_mathmul`
+8. `out_file`
 
 
 **2.**
-`in_input`
-`in_file`
+1. `in_input`
+2. `in_file`
 
 
 **3.**
-`math_input
-`math_add`
-`math_sub`
-`math_div`
-`math_mul`
-`math_countup`
-`math_countdown`
+1. `math_input
+2. `math_add`
+3. `math_sub`
+4. `math_div`
+5. `math_mul`
+6. `math_countup`
+7. `math_countdown`
 
 
 **4.**
-`xlib_run
-`xlib_ret
-`.`
+1. `xlib_run
+2. `xlib_ret
+3. `.`
 
 
 **5.**
-`end_keyout`
-`end_stall`
-`end_program`
-`end_error`
+1. `end_keyout`
+2. `end_stall`
+3. `end_program`
+4. `end_error`
 
 
 **6.**
-`check_os`
-`check_line`
-`check_date`
-`check_time`
-`check_gpu`
-`check_cpu`
-`check_ram`
+1. `check_os`
+2. `check_line`
+3. `check_date`
+4. `check_time`
+5. `check_gpu`
+6. `check_cpu`
+7. `check_ram`
 
 
 **7.**
-`if_input` Action: put the word you wish to search on the first action line and put the line skip number on action line two.
-`if_output`
-`if_hit`
-`if_hitline`
+1. `if_input` Action: put the word you wish to search on the first action line and put the line skip number on action  line two.
+2. `if_output`
+3. `if_hit`
+4. `if_hitline`
 
 
 **8.**
-`tap_tile` Actions: put a number on the first action line and one on the second line, to resize the command window.
-`tap_operation` Actions: `noerror` , `yeserror`.
-`tap_head` Actions: type the title you want on the action line.
+1. `tap_tile` Actions: put a number on the first action line and one on the second line, to resize the command window.
+2. `tap_operation` Actions: `noerror` , `yeserror`.
+3. `tap_head` Actions: type the title you want on the action line.
 
 
 **9.**
-`log_error`
-`log_time`
-`log_date`
-`log_line` Actions: type the log message on the first action line.
+1. `log_error`
+2. `log_time`
+3. `log_date`
+4. `log_line` Actions: type the log message on the first action line.
