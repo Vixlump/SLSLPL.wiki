@@ -8,6 +8,7 @@
 7. `if`
 8. `tap`
 9. `log`
+10. `glib`
 
 
 **1.**
@@ -24,6 +25,9 @@
 **2.**
 1. `in_input`
 2. `in_file`
+3. `in_mem
+4. `in_intomem`
+5. `in_scantomem`
 
 
 **3.**
@@ -40,6 +44,7 @@
 1. `xlib_run`
 2. `xlib_ret`
 3. `.`
+4. `xlib_scan
 
 
 **5.**
@@ -60,10 +65,11 @@
 
 
 **7.**
-1. `if_input` Action: put the word you wish to search on the first action line and put the line skip number on action  line two.
+1. `if_input` Action: put the word you wish to search on the first action line and put the line skip to number on action line two.
 2. `if_output`
 3. `if_hit`
 4. `if_hitline`
+5. `if_mem`
 
 
 **8.**
@@ -78,3 +84,9 @@
 3. `log_date`
 4. `log_line` Actions: type the log message on the first action line.
 5. `log_input`
+
+
+**10.**
+1.
+2.
+3.
