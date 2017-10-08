@@ -2,13 +2,18 @@
 1. `out`
 2. `in`
 3. `math`
-4. `xlib`
+4. `lib`
 5. `end`
 6. `check`
 7. `if`
 8. `tap`
 9. `log`
 10. `glib`
+11. `olib`
+12. `winlib`
+13. `mem`
+14. `web`
+15. `note`
 
 
 **1.**
@@ -31,20 +36,14 @@
 
 
 **3.**
-1. `math_input`
-2. `math_add`
-3. `math_sub`
-4. `math_div`
-5. `math_mul`
-6. `math_countup`
-7. `math_countdown`
+1. `math_mem`
 
 
 **4.**
-1. `xlib_run`
-2. `xlib_ret`
+1. `lib_run`
+2. `lib_ret`
 3. `.`
-4. `xlib_scan
+4. `lib_scan
 
 
 **5.**
@@ -60,9 +59,12 @@
 3. `check_date`
 4. `check_time`
 5. `check_gpu`
-6. `check_cpu`
-7. `check_ram`
-
+6. `check_ram`
+7. `check_cpu`
+8. `check_cpuarc`
+9. `check_cpuid`
+10. `check_cpulvl`
+11. `check_cpurev`
 
 **7.**
 1. `if_input` Action: put the word you wish to search on the first action line and put the line skip to number on action line two.
@@ -70,11 +72,13 @@
 3. `if_hit`
 4. `if_hitline`
 5. `if_mem`
+6. `if_keyinput`
+7. `if_
 
 
 **8.**
 1. `tap_tile` Actions: put a number on the first action line and one on the second line, to resize the command window.
-2. `tap_operation` Actions: `noerror` , `yeserror`.
+2. `tap_operation` Actions: `~noerror` , `~yeserror`.
 3. `tap_head` Actions: type the title you want on the action line.
 
 
